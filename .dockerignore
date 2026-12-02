@@ -1,0 +1,12 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/
+data/
+mlruns/
+reports/
+tests/
+catboost_info/
+requirements-full.txt

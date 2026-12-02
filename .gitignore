@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.kaggle/
+.DS_Store
+
+# data (too large for Git: ~470 MB)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# generated artifacts
+mlruns/
+catboost_info/
+notebooks/models/
+notebooks/reports/
+
+# NOTE: models/best_model.joblib (~0.7 MB) is committed on purpose,
+# so the Docker image / Azure deployment can use it.
+data/raw/
+data/processed/
+G:\NTI\Project_ML_NTI\Machine-Learning-Project-NTI\data\processed
