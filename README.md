@@ -30,3 +30,7 @@ streamlit run app/streamlit_app.py
 ## Updating the model
 Replace `models/best_model.joblib` and `models/threshold.json` and push again.
 Keep the versions in `requirements.txt` identical to the ones used for training.
+## Tech Stack
+- Python
+- XGBoost
+- Streamlit
